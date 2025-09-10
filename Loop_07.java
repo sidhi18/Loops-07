@@ -23,7 +23,7 @@ public class Loop_07 {
 
         // palindrome string check
         System.out.println("Enter string (number/word)");
-        String string = sc.nextLine();
+        String string = sc.next();
         StringBuilder sb = new StringBuilder(string);
         StringBuilder sb1 = new StringBuilder();
        for (int i = string.length()-1 ; i>=0;i--){
@@ -50,7 +50,7 @@ public class Loop_07 {
 
         // vowels and consonants
         System.out.print("Enter the word : ");
-        String word = sc.nextLine();
+        String word = sc.next();
         int length = word.length();
         int vowelAdd = 0;
         int consonant = 0;
@@ -67,4 +67,5 @@ public class Loop_07 {
 
     }
 }
+
 
